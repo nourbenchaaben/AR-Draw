@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -2067402452, guid: 8a9a760f95896c34689febc965510927, type: 3}
+  m_Name: VuforiaConfiguration
+  m_EditorClassIdentifier: 
+  vuforia:
+    vuforiaLicenseKey: ARzYO5b/////AAABmdiFHLSUqEuBvYrp4rzyKzVvbM37XzlmGPWsH1brFGWUeBkYi0Si8lfbL1zyR1CZ1Q4CjhDgqJ43fyQ6qLdh2kdakg52foonJ0HZSJKAxzAFat17LNiLhNp5HNG96Tgmm6tk/YgnVOlGa098g5q1vvhDV7GH2kVplNYnIxg2kQrV8Mt6DnoVLkSMxsRSRG4twPx6HKF9/aQu2Gm8k2ErtEkmpN6HDzaVP9zEgEzXMEwilQ4xr7oV0joLZMQSlnKt4W08cNNsdolBcVP323E1cgr8M4JxCVrTC8gyX1XZBu/FQZj6YXYA6tofLNlXeYPRMWN1Mdc7bvdkXd/vVp2A62YNXjsX3jOZFbqhSaLJA4no
+    ufoLicenseKey: QVJHTGRzTC8vLy8vQUFBQUtKVEx4U25jM0UzSmpheXd4WXlxN0VpUmMyK0NWalpucVJoZ0JsTU1UdDl3THkydzhhWWNNVEJlRHppWGI5VkJUM3g0ZWlOZFBrMDNiLzhlTEY2a2xDcDhjWnMrWFdHKzl6NCtIenlYUHhOL3JZNXVmQ2VDaE5ZRGdBSU5BU0w3ZDFpcnkySFh5aGdXSXBEMDA3K3h5K1BrSUVlRWNBOTllNnVlLzMwcVhTSVFsV2MvdDBZTGdwUFJjRWtlcGxzRi9taXlhb3ZhYzlYZUFJeEU5Rkd2c291bXpwZTZQMUFBTDhOQmtVWVY0S28vRURoNDRNTFZWRHpGN1lCdWFuVDFmdWpRMW1tSlFTRk11WXU2Z0FOYytiRWtxT2VlaG5QaUt5a1k4L3J2YmVIVjhoL0sxdDJiQk9OSEoxZjRqd2VSa21ValFqNllnOFAxNDMwcnYrN3RnOWhUNVNHcjlRT1lZSDd0TkVtV2ZhMnE=
+    delayedInitialization: 0
+    cameraDeviceModeSetting: -1
+    maxSimultaneousImageTargets: 1
+    maxSimultaneousObjectTargets: 1
+    useDelayedLoadingObjectTargets: 0
+    modelTargetRecoWhileExtendedTracked: 1
+    version: 8.5.9
+    eulaAcceptedVersions: '{"Values":["11.4","8.5"]}'
+  database:
+    disableModelExtraction: 0
+  videoBackground:
+    numDivisions: 2
+    videoBackgroundShader: {fileID: 4800000, guid: f40623b353e2f1943b1b3ba42975db7a, type: 3}
+    videoBackgroundEnabled: 1
+  deviceTracker:
+    autoInitTracker: 0
+    autoStartTracker: 0
+    arcoreRequirement: 0
+    autoImportArcore: 0
+  smartTerrain:
+    autoInitTracker: 0
+    autoStartTracker: 0
+  webcam:
+    deviceNameSetInEditor: 
+    turnOffWebCam: 0
+    renderTextureLayer: 30
